@@ -2,67 +2,21 @@
 
 To install normalMagic please see the relevant section for your version:
 
-[**Base Version**](#base-version-asset-library) is installed as an **asset library.**
-
 [**Pro Version**](#pro-version-add-on) is installed as an **add-on** (that is packaged with the asset library).
 
+[**Base Version**](#base-version-asset-library) is installed as an **asset library.**
 
-
-## Base Version (Asset Library)
-
-<iframe width="900" height="390" src="https://www.youtube.com/embed/JhmOyhYI4zM?si=6bum43lpGP8y-p-x&amp;start=101" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-The Base version of normalMagic is installed as an **asset library**, not an add-on.
-
-
-!!! tip "TLDR"
-    Download the **.zip**, extract to a folder, add the folder as an asset library.
-    
-    For more detailed instructions see below.
-
-    !!! info "For more information on asset libraries you can check Blender's [Official Documentation](https://docs.blender.org/manual/en/dev/files/asset_libraries/introduction.html#introduction)"
-
-### First Time Install
-
-1. Download latest .zip file for the closest Blender version (*normalMagic 4.5 v1.0.blend*).
-2. Unzip/extract to a folder in your desired location.
-3. Open Blender and go to **Edit/Preferences/Asset Libraries.**
-4. Click ++"\+"++ Add Asset Library.  
-    ![install_1](assets/install/install_1.png)
-5. Navigate to the unzipped folder and press **Add Asset Library**.  
-    ![install_2](assets/install/install_2.png)
-6. You should now see "normalMagic" in your asset libraries.  
-**Optional**: Here you can choose how the data is imported by default. **Link** keeps scenes up to date with the installed library and reduces file sizes, but files need the library to open. **Pack** and **Append** store a copy in each file, so files work anywhere but keep their version until you [update them](#update-existing-scenes). See the [Official Documentation](https://docs.blender.org/manual/en/latest/editors/asset_browser.html#import-settings) for more information. ![install_3](./assets/install/install_3.png)
-
-normalMagic should now be installed. Modifiers will now show up under the **Add Modifier** menu:
-
-![install_check](./assets/install/add_modifier.gif)
-
-### Update Asset Library
-
-To update to a newer version of the normalMagic asset library:
-
-1. Remove existing asset library under **Edit/Preferences/File Paths/Asset Libraries.**
-2. Repeat [install instructions](#first-time-install) to add new version.
-
-Alternatively you could replace the files in the existing library with the newer ones.
-
-
-----
 
 
 ## Pro Version (Add-on)
 
-<iframe width="900" height="390" src="https://www.youtube.com/embed/0sf4ywieXwA?si=OkeINCXTq5aEIvTH&amp;start=373" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 The Pro version of normalMagic is installed as an add-on. The asset library is now packaged with the add-on and can be set up with a single click.
 
 !!! tip "TLDR"
     - Download the add-on **.zip** file and drag it into Blender's viewport.
     - The asset library is set up automatically.
-
-!!! warning "Remove Existing Asset Libraries"
-    Updating from 1.x versions will require removing the existing asset library from **Edit/Preference/File Paths/Asset Libraries**.
+<iframe width="900" height="390" src="https://www.youtube.com/embed/0sf4ywieXwA?si=OkeINCXTq5aEIvTH&amp;start=373" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     
 
 ### Install Add-on
@@ -91,7 +45,50 @@ It is advised to use the asset library bundled with the add-on to keep them in s
 
 Your preferences and [Modifier Defaults](./add-on/modifier_defaults.md) are kept when updating.
 
----- 
+
+----
+
+
+## Base Version (Asset Library)
+
+<iframe width="900" height="390" src="https://www.youtube.com/embed/JhmOyhYI4zM?si=6bum43lpGP8y-p-x&amp;start=101" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+The Base version of normalMagic is installed as an **asset library**, not an add-on.
+
+
+!!! tip "TLDR"
+    Download the **.zip**, extract to a folder, add the folder as an asset library.
+    
+    For more detailed instructions see below.
+
+    !!! info "For more information on asset libraries you can check Blender's [Official Documentation](https://docs.blender.org/manual/en/dev/files/asset_libraries/introduction.html#introduction)"
+
+### First Time Install
+
+1. Download the latest Base version .zip file.
+2. Unzip/extract to a folder in your desired location.
+3. Open Blender and go to **Edit/Preferences/File Paths/Asset Libraries.**
+4. Click ++"\+"++ Add Asset Library.  
+    ![install_1](assets/install/install_1.png)
+5. Navigate to the unzipped folder and press **Add Asset Library**.  
+    ![install_2](assets/install/install_2.png)
+6. You should now see "normalMagic" in your asset libraries.  
+**Optional**: Here you can choose how the data is imported by default. **Link** keeps scenes up to date with the installed library and reduces file sizes, but files need the library to open. **Pack** and **Append** store a copy in each file, so files work anywhere but keep their version until you [update them](#update-existing-scenes). See the [Official Documentation](https://docs.blender.org/manual/en/latest/editors/asset_browser.html#import-settings) for more information. ![install_3](./assets/install/install_3.png)
+
+normalMagic should now be installed. Modifiers will now show up under the **Add Modifier** menu:
+
+![install_check](./assets/install/add_modifier.gif)
+
+### Update Asset Library
+
+To update to a newer version of the normalMagic asset library:
+
+1. Remove existing asset library under **Edit/Preferences/File Paths/Asset Libraries.**
+2. Repeat [install instructions](#first-time-install) to add new version.
+
+Alternatively you could replace the files in the existing library with the newer ones.
+
+----
 
 ## Update Existing Scenes
 Modifiers that already exist in scenes might need updating depending on your asset library setup.

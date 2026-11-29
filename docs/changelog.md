@@ -19,6 +19,7 @@
 - [Symmetrize](./mesh_tools/symmetrize.md):
 	- New "Center Points" output attribute.
 - [Surface Insert](./mesh_tools/surface_insert.md):
+	- Fixed small errors with insert normals.
 	- Around 13% faster.
 - Internal helper node groups are now hidden from the Add › Group menu. Turn on "Show Hidden" in Blender's search preferences to see them.
 
