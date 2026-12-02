@@ -33,6 +33,7 @@ Shows the asset library the add-on is using, its version and its location. If th
     - **Packed.** (Default) Pack node groups into each file. Files work anywhere and keep their version until you update them.
     - **Linked.** Link node groups from the asset library. Files always use the installed version, but need the asset library to open correctly.
 - **Offer to Update Existing Modifiers.** Show a button to update normalMagic modifiers in files made with an older version. See [Update Existing Scenes](../install.md#update-existing-scenes).
+- **Use Local Assets.** Use normalMagic node groups marked as assets in the open file instead of the asset library's. Only useful if you're editing the node groups yourself. Off by default.
 
 ### Other normalMagic Libraries
 

@@ -87,7 +87,7 @@ Controlling falloff is covered [here](../common_settings.md#mask-falloff)
 #### Insert Mesh Normals
 This section controls how much of the surface normals are transferred to the insert mesh. This is most useful when using ***Blend with Surface***.
 
-- **Normal Masking**
+- **Masking Type**
     - **Projection Mask**. Use the same mask falloff as the projection
     - **New Mask**. Create a new mask for normals
 

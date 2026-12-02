@@ -78,7 +78,7 @@ Many operations involve offsetting the surface of a mesh. These settings will de
     - **None:**
     Points are offset the same distance regardless of face angles.  
     - **Simple:**
-    Distance of offset is limited to attempt even thickness with neighboring faces.  
+    Distance of offset is limited to attempt even thickness with neighboring faces. Matches Blender's native Solidify "Even Thickness" (since 2.1, see the [changelog](./changelog.md#210)).  
     - **Constraints:**
     Distance of offset is projected to attempt even thickness with neighboring faces.
 </div>

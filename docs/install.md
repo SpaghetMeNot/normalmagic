@@ -101,13 +101,26 @@ The add-on detects normalMagic modifiers made with an older version.
 
 When opening an older file a **Newer Modifiers Available** message shows at the top of the sidebar panel, and an :material-information-outline: info dropdown shows in the [modifier header](./add-on/modifier_header.md#warnings).
 
-- **Update Packed Modifiers.** Replace old modifiers with the versions from the current asset library. With the **Linked** [import method](./add-on/preferences.md#asset-library) you can choose **Update & Link** or **Update Packed** instead.
+- **Update Packed Modifiers.** Replace modifiers packed with an older version with the versions from the current asset library.
+- **Update Linked Modifiers.** Replace modifiers linked from another or missing file (an old install, another library) with the current asset library's.
 - **Ignore, Keep Old Versions.** Keep the old versions in this file. You'll be asked again when a newer version of normalMagic is installed.
+
+If your [Import Method](./add-on/preferences.md#asset-library) differs from how the modifiers are stored now, the update dialog lets you choose to pack or link the new versions.
 
 Modifier settings are kept when updating. Updating can be undone with ++"Ctrl"+"Z"++.
 
 !!! warning "Breaking Changes"
-    If a modifier has changed in a way that may affect how existing scenes look, a **Breaking Changes** dialog lists those modifiers before updating. Untick any you want to keep at their old version.
+    If a modifier has changed in a way that may affect how existing scenes look, the update dialog lists those modifiers and what changed. For each one, choose:
+
+    - **Keep Results.** (Default, when available) Adjust the input values so the result looks the same as before.
+    - **Keep Values.** Leave the input values as they are. The result changes as described.
+    - **Skip.** Keep the old version of this modifier.
+
+#### Linked Modifier Changes
+Linked modifiers update as soon as a file is opened, so their settings may have been made for an older version. When this affects the result, a **Modifier Changes** warning shows in the 3D viewport header (and in the sidebar and modifier header). Press ++"Review Changes..."++ to choose **Keep Results** or **Keep Values** for each modifier.
+
+#### Add-on Updated While a File Is Open
+Blender only loads the new modifiers when a file is opened. If you update the add-on with a file open, a **normalMagic Was Updated** message shows instead. Press ++"Reopen File"++ (you'll be asked to save first if there are unsaved changes), then update as usual.
 
 To turn off update checks, disable **Offer to Update Existing Modifiers** in the [preferences](./add-on/preferences.md#asset-library).
 

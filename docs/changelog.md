@@ -4,10 +4,25 @@
 
 ### Asset Library
 
+!!! warning "Breaking Change: Simple Even Thickness"
+    The **Simple** [Even Thickness](./common_settings.md#even-thickness) method now matches Blender's native Solidify "Even Thickness". Offsets are around **1.5x further** than before and now closely match the value you enter. This affects:
+
+    - [Solidify Pro](./mesh_tools/solidify_pro.md): Thickness.
+    - [Boolean Pro](./mesh_tools/boolean_pro.md): Outset (and Inset in Slice mode).
+    - [Boolean Extrude](./mesh_tools/boolean_extrude.md): Extrude Amount and Cutter Outset.
+    - [Boolean Trim](./mesh_tools/boolean_trim.md): Offset.
+    - [Offset Surface](./mesh_tools/offset_surface.md): Distance (except with a Custom direction).
+
+    With the Pro add-on, choose **Keep Results** when [updating existing scenes](./install.md#update-existing-scenes) to rescale these values so your scenes look the same.
+
 - [Cut Groove](./mesh_tools/cut_groove.md):
 	- Added [Cutter Alignment](./mesh_tools/cut_groove.md#cutter-geometry) option. Choose how the groove is positioned relative to the cutter.
 - [Solidify Pro](./mesh_tools/solidify_pro.md):
 	- New [Bevel Weights](./mesh_tools/solidify_pro.md#bevel-weights) panel. Control how edge and vertex bevel weights are carried over to the rim.
+	- New **Transfer** [Rim Material](./mesh_tools/solidify_pro.md#materials) option (now the default). Rim faces use the material of the faces they're attached to.
+	- New **Original** [Rim UVs](./mesh_tools/solidify_pro.md#uvs) option. Keeps the UVs from the input mesh. "UVs" is now called "Rim UVs".
+- [Project to Surface](./mesh_tools/project_to_surface.md):
+	- Fixed small gaps in UVs when using [Transfer UVs](./mesh_tools/project_to_surface.md#transfer-uvs).
 - [Boolean Pro](./mesh_tools/boolean_pro.md):
 	- Removed the "Sequential" Float solver option. This fixes Boolean Pro being ~3x slower in Blender 5.2.
 	- Fixed wrong results with Union, Intersect and Slice when cutter islands overlap each other.
@@ -21,16 +36,25 @@
 - [Surface Insert](./mesh_tools/surface_insert.md):
 	- Fixed small errors with insert normals.
 	- Around 13% faster.
+	- "Normal Masking" is now called **Masking Type**.
+- [Smooth Normals](./normal_tools/smooth_normals.md):
+	- Removed a stray "Selection" output.
+- Tidied option names and tooltips across the library, e.g. Bent Normals "Cone Angle", Mark Sharp "Custom Normal Seams" and Smooth Normals "Smooth Method". Existing settings are kept.
 - Internal helper node groups are now hidden from the Add › Group menu. Turn on "Show Hidden" in Blender's search preferences to see them.
 
 ### Pro Add-on
 
-- [Modifier Updates for Existing Scenes](./install.md#update-existing-scenes). Modifiers in scenes made with an older version can now be updated with one click from the sidebar or modifier header. Settings are kept and the update can be undone.
+- [Modifier Updates for Existing Scenes](./install.md#update-existing-scenes):
+	- Modifiers in scenes made with an older version can now be updated with one click from the sidebar or modifier header. Settings are kept and the update can be undone.
+	- Breaking changes are listed before updating. Per modifier, choose **Keep Results** (adjust values so the scene looks the same), **Keep Values** or **Skip**.
+	- Linked modifiers that changed since the file was saved show a **Modifier Changes** warning in the 3D viewport header, with **Review Changes** to keep their old look.
+	- If the add-on is updated while a file is open, a **Reopen File** button loads the new modifiers.
 - [Asset Library Preferences](./add-on/preferences.md#asset-library):
 	- The bundled asset library is now set up automatically when the add-on is installed or updated.
 	- Choose between the **Bundled** library or a **Custom** one.
 	- New **Import Method** option: **Packed** (default) or **Linked**.
 	- Other normalMagic asset libraries (e.g. Base version) are listed so they can be disabled or removed.
+	- New **Use Local Assets** option, for editing normalMagic node groups in your own file.
 - Preferences and [Modifier Defaults](./add-on/modifier_defaults.md) are now kept when updating the add-on.
 - [Free Normals Warnings](./add-on/free_normals.md). New warnings when "Free" custom normals won't follow edits or deformation, with one-click fixes.
 - [Modifier Header](./add-on/modifier_header.md):

@@ -103,11 +103,25 @@ Control normals and sharp edges.
 
 ### Materials
 
-Specify material to use on rim, you can either set material by index or specify a material.
+Set the material of the rim faces.
+
+- **Rim Material:** How to set the rim material:
+    - **Transfer:** (Default) Rim faces use the material of the faces they're attached to.
+    - **Index:** Set a material index for rim faces.
+    - **Specify:** Choose a material for rim faces.
 
 ### UVs
 
-Choose whether and how to generate UVs on rim faces
+Choose whether and how to generate UVs on rim faces.
+
+- **Rim UVs:** How to generate UVs along the rim:
+    - **None:** (Default) Don't generate UVs on the rim.
+    - **Original:** Keep the UVs from the input mesh.
+    - **Ribbon:** Generate ribbon UVs along the rim.
+    - **Flat:** Generate flat UVs on the rim.
+- **UV Map:** Name of the UV map to store rim UVs in.
+- **Scale:** Scale generated UVs.
+- **Offset:** Offset generated UVs.
 
 ### Selection
 
