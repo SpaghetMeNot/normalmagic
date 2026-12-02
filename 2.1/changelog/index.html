@@ -1826,6 +1826,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#203" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.0.3
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.0.3">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pro-add-on_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pro Add-on
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#202" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1877,7 +1905,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#pro-add-on_1" class="md-nav__link">
+  <a href="#pro-add-on_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         Pro Add-on
@@ -1927,7 +1955,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#pro-add-on_2" class="md-nav__link">
+  <a href="#pro-add-on_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         Pro Add-on
@@ -2082,6 +2110,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#203" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.0.3
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.0.3">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pro-add-on_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pro Add-on
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#202" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2133,7 +2189,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#pro-add-on_1" class="md-nav__link">
+  <a href="#pro-add-on_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         Pro Add-on
@@ -2183,7 +2239,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#pro-add-on_2" class="md-nav__link">
+  <a href="#pro-add-on_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         Pro Add-on
@@ -2257,6 +2313,18 @@
 <h1 id="changelog">Changelog<a class="headerlink" href="#changelog" title="Permanent link">¶</a></h1>
 <h2 id="210">2.1.0<a class="headerlink" href="#210" title="Permanent link">¶</a></h2>
 <h3 id="asset-library">Asset Library<a class="headerlink" href="#asset-library" title="Permanent link">¶</a></h3>
+<div class="admonition warning">
+<p class="admonition-title">Breaking Change: Simple Even Thickness</p>
+<p>The <strong>Simple</strong> <a href="../common_settings/#even-thickness">Even Thickness</a> method now matches Blender's native Solidify "Even Thickness". Offsets are around <strong>1.5x further</strong> than before and now closely match the value you enter. This affects:</p>
+<ul>
+<li><a href="../mesh_tools/solidify_pro/">Solidify Pro</a>: Thickness.</li>
+<li><a href="../mesh_tools/boolean_pro/">Boolean Pro</a>: Outset (and Inset in Slice mode).</li>
+<li><a href="../mesh_tools/boolean_extrude/">Boolean Extrude</a>: Extrude Amount and Cutter Outset.</li>
+<li><a href="../mesh_tools/boolean_trim/">Boolean Trim</a>: Offset.</li>
+<li><a href="../mesh_tools/offset_surface/">Offset Surface</a>: Distance (except with a Custom direction).</li>
+</ul>
+<p>With the Pro add-on, choose <strong>Keep Results</strong> when <a href="../install/#update-existing-scenes">updating existing scenes</a> to rescale these values so your scenes look the same.</p>
+</div>
 <ul>
 <li><a href="../mesh_tools/cut_groove/">Cut Groove</a>:<ul>
 <li>Added <a href="../mesh_tools/cut_groove/#cutter-geometry">Cutter Alignment</a> option. Choose how the groove is positioned relative to the cutter.</li>
@@ -2264,6 +2332,12 @@
 </li>
 <li><a href="../mesh_tools/solidify_pro/">Solidify Pro</a>:<ul>
 <li>New <a href="../mesh_tools/solidify_pro/#bevel-weights">Bevel Weights</a> panel. Control how edge and vertex bevel weights are carried over to the rim.</li>
+<li>New <strong>Transfer</strong> <a href="../mesh_tools/solidify_pro/#materials">Rim Material</a> option (now the default). Rim faces use the material of the faces they're attached to.</li>
+<li>New <strong>Original</strong> <a href="../mesh_tools/solidify_pro/#uvs">Rim UVs</a> option. Keeps the UVs from the input mesh. "UVs" is now called "Rim UVs".</li>
+</ul>
+</li>
+<li><a href="../mesh_tools/project_to_surface/">Project to Surface</a>:<ul>
+<li>Fixed small gaps in UVs when using <a href="../mesh_tools/project_to_surface/#transfer-uvs">Transfer UVs</a>.</li>
 </ul>
 </li>
 <li><a href="../mesh_tools/boolean_pro/">Boolean Pro</a>:<ul>
@@ -2283,19 +2357,33 @@
 </ul>
 </li>
 <li><a href="../mesh_tools/surface_insert/">Surface Insert</a>:<ul>
+<li>Fixed small errors with insert normals.</li>
 <li>Around 13% faster.</li>
+<li>"Normal Masking" is now called <strong>Masking Type</strong>.</li>
 </ul>
 </li>
+<li><a href="../normal_tools/smooth_normals/">Smooth Normals</a>:<ul>
+<li>Removed a stray "Selection" output.</li>
+</ul>
+</li>
+<li>Tidied option names and tooltips across the library, e.g. Bent Normals "Cone Angle", Mark Sharp "Custom Normal Seams" and Smooth Normals "Smooth Method". Existing settings are kept.</li>
 <li>Internal helper node groups are now hidden from the Add › Group menu. Turn on "Show Hidden" in Blender's search preferences to see them.</li>
 </ul>
 <h3 id="pro-add-on">Pro Add-on<a class="headerlink" href="#pro-add-on" title="Permanent link">¶</a></h3>
 <ul>
-<li><a href="../install/#update-existing-scenes">Modifier Updates for Existing Scenes</a>. Modifiers in scenes made with an older version can now be updated with one click from the sidebar or modifier header. Settings are kept and the update can be undone.</li>
+<li><a href="../install/#update-existing-scenes">Modifier Updates for Existing Scenes</a>:<ul>
+<li>Modifiers in scenes made with an older version can now be updated with one click from the sidebar or modifier header. Settings are kept and the update can be undone.</li>
+<li>Breaking changes are listed before updating. Per modifier, choose <strong>Keep Results</strong> (adjust values so the scene looks the same), <strong>Keep Values</strong> or <strong>Skip</strong>.</li>
+<li>Linked modifiers that changed since the file was saved show a <strong>Modifier Changes</strong> warning in the 3D viewport header, with <strong>Review Changes</strong> to keep their old look.</li>
+<li>If the add-on is updated while a file is open, a <strong>Reopen File</strong> button loads the new modifiers.</li>
+</ul>
+</li>
 <li><a href="../add-on/preferences/#asset-library">Asset Library Preferences</a>:<ul>
 <li>The bundled asset library is now set up automatically when the add-on is installed or updated.</li>
 <li>Choose between the <strong>Bundled</strong> library or a <strong>Custom</strong> one.</li>
 <li>New <strong>Import Method</strong> option: <strong>Packed</strong> (default) or <strong>Linked</strong>.</li>
 <li>Other normalMagic asset libraries (e.g. Base version) are listed so they can be disabled or removed.</li>
+<li>New <strong>Use Local Assets</strong> option, for editing normalMagic node groups in your own file.</li>
 </ul>
 </li>
 <li>Preferences and <a href="../add-on/modifier_defaults/">Modifier Defaults</a> are now kept when updating the add-on.</li>
@@ -2349,6 +2437,16 @@
 <li>Fixed errors when the asset library is missing (Mark Sharp, Symmetrize, Project to Surface and Boolean Pro with no cutters).</li>
 <li>When the asset library is missing, operators now cancel without changing anything. Previously cutter settings were still applied and Split left a stray duplicate.</li>
 </ul>
+<h2 id="203">2.0.3<a class="headerlink" href="#203" title="Permanent link">¶</a></h2>
+<h3 id="pro-add-on_1">Pro Add-on<a class="headerlink" href="#pro-add-on_1" title="Permanent link">¶</a></h3>
+<ul>
+<li><a href="../add-on/boolean_pro/#convert-existing-booleans">Convert Existing Booleans</a>:<ul>
+<li>Fixed a crash when Boolean Pro wasn't already in the file.</li>
+<li>Converted modifiers keep their name (no more ".001").</li>
+<li>Cancels with an error message when the asset library is missing.</li>
+</ul>
+</li>
+</ul>
 <h2 id="202">2.0.2<a class="headerlink" href="#202" title="Permanent link">¶</a></h2>
 <h3 id="asset-library_1">Asset Library<a class="headerlink" href="#asset-library_1" title="Permanent link">¶</a></h3>
 <ul>
@@ -2378,7 +2476,7 @@
 </ul>
 </li>
 </ul>
-<h3 id="pro-add-on_1">Pro Add-on<a class="headerlink" href="#pro-add-on_1" title="Permanent link">¶</a></h3>
+<h3 id="pro-add-on_2">Pro Add-on<a class="headerlink" href="#pro-add-on_2" title="Permanent link">¶</a></h3>
 <ul>
 <li>Fixed an error message when removing modifiers.</li>
 </ul>
@@ -2427,7 +2525,7 @@
 </ul>
 </li>
 </ul>
-<h3 id="pro-add-on_2">Pro Add-on<a class="headerlink" href="#pro-add-on_2" title="Permanent link">¶</a></h3>
+<h3 id="pro-add-on_3">Pro Add-on<a class="headerlink" href="#pro-add-on_3" title="Permanent link">¶</a></h3>
 <ul>
 <li>Single file download/install for normalMagic Pro (Asset library is now packaged with the add-on)</li>
 <li><a href="../add-on/surface_integration/">Surface Integration</a>. New panel, contains operators for:<ul>

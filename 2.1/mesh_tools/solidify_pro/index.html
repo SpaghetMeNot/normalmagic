@@ -2276,9 +2276,29 @@
 - <strong>Extend Sharpness:</strong> Extend sharp edges across the rim.
 - <strong>Match Boundary Normals:</strong> Match normals along the rim boundary. Requires at least one edge loop.</p>
 <h3 id="materials">Materials<a class="headerlink" href="#materials" title="Permanent link">¶</a></h3>
-<p>Specify material to use on rim, you can either set material by index or specify a material.</p>
+<p>Set the material of the rim faces.</p>
+<ul>
+<li><strong>Rim Material:</strong> How to set the rim material:<ul>
+<li><strong>Transfer:</strong> (Default) Rim faces use the material of the faces they're attached to.</li>
+<li><strong>Index:</strong> Set a material index for rim faces.</li>
+<li><strong>Specify:</strong> Choose a material for rim faces.</li>
+</ul>
+</li>
+</ul>
 <h3 id="uvs">UVs<a class="headerlink" href="#uvs" title="Permanent link">¶</a></h3>
-<p>Choose whether and how to generate UVs on rim faces</p>
+<p>Choose whether and how to generate UVs on rim faces.</p>
+<ul>
+<li><strong>Rim UVs:</strong> How to generate UVs along the rim:<ul>
+<li><strong>None:</strong> (Default) Don't generate UVs on the rim.</li>
+<li><strong>Original:</strong> Keep the UVs from the input mesh.</li>
+<li><strong>Ribbon:</strong> Generate ribbon UVs along the rim.</li>
+<li><strong>Flat:</strong> Generate flat UVs on the rim.</li>
+</ul>
+</li>
+<li><strong>UV Map:</strong> Name of the UV map to store rim UVs in.</li>
+<li><strong>Scale:</strong> Scale generated UVs.</li>
+<li><strong>Offset:</strong> Offset generated UVs.</li>
+</ul>
 <h3 id="selection">Selection<a class="headerlink" href="#selection" title="Permanent link">¶</a></h3>
 <p>Which faces to solidify. See <a href="../../common_settings/#selection">selection settings</a> for more information.</p>
 
