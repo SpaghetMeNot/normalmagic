@@ -92,6 +92,15 @@
 - Fixed errors when the asset library is missing (Mark Sharp, Symmetrize, Project to Surface and Boolean Pro with no cutters).
 - When the asset library is missing, operators now cancel without changing anything. Previously cutter settings were still applied and Split left a stray duplicate.
 
+## 2.0.3
+
+### Pro Add-on
+
+- [Convert Existing Booleans](./add-on/boolean_pro.md#convert-existing-booleans):
+	- Fixed a crash when Boolean Pro wasn't already in the file.
+	- Converted modifiers keep their name (no more ".001").
+	- Cancels with an error message when the asset library is missing.
+
 ## 2.0.2
 
 ### Asset Library
