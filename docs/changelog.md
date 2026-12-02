@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.3
+
+### Pro Add-on
+
+- [Convert Existing Booleans](./add-on/boolean_pro.md#convert-existing-booleans):
+	- Now in the ***Object › Convert*** menu as **Convert Boolean Modifiers**, so it can also be found with ++"F3"++ search.
+	- Fixed a crash when Boolean Pro wasn't already in the file.
+	- Converted modifiers keep their name (no more ".001").
+	- Cancels with an error message when the asset library is missing.
+
 ## 2.0.2
 
 ### Asset Library
